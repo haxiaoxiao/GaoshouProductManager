@@ -1,0 +1,47 @@
+# Product Demo Generator 配置文件示例
+# 复制此文件为 config.toml 并填入你的配置
+
+[app]
+language = "zh-CN"
+output_dir = "./output"
+log_level = "info"
+
+# LLM 模型配置 - 默认模型（多模态）
+[llm.default]
+api_key = "your-api-key-here"
+base_url = "https://api.openai.com/v1"
+model_name = "gpt-4o"
+
+# 可选：为特定任务配置不同模型
+# [llm.vision]
+# api_key = "your-vision-api-key"
+# base_url = "https://api.openai.com/v1"
+# model_name = "gpt-4o"
+
+# [llm.copywriting]
+# api_key = "your-text-api-key"
+# base_url = "https://api.deepseek.com/v1"
+# model_name = "deepseek-chat"
+
+[video]
+resolution = [1920, 1080]
+fps = 30
+format = "mp4"
+mouse_style = "default"
+
+[subtitle]
+enabled = true
+font_size = 24
+position = "bottom"
+color = "#FFFFFF"
+bg_color = "#000000CC"
+
+# TTS 配置 (Phase 2)
+# [tts]
+# provider = "edge-tts"
+# voice = "zh-CN-XiaoxiaoNeural"
+# speed = 1.0
+
+[server]
+port = 3721
+host = "0.0.0.0"

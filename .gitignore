@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+.next/
+dist/
+build/
+out/
+output/
+storage/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+
+# Local secrets and machine-specific config
+.env
+.env.*
+config.toml
+*.pem
+
+# Runtime/user generated files
+uploads/
+*.log
+
+# Local tool metadata
+.DS_Store
+.joycode/
+.vscode/
+.idea/
+
+# Temporary local helper scripts
+~/
